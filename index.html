@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Milagrosa — Velas Aromáticas, Sahumerios y Bienestar en Asunción</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Descubre Velas La Milagrosa en Asunción, Paraguay. Velas aromáticas artesanales, sahumerios y productos de bienestar diseñados para iluminar tu hogar y tu alma.">
+    <meta name="keywords" content="velas, sahumerios, bienestar, asuncion, paraguay, cera de soja, artesanal, místico, autocuidado, velas aromaticas, la milagrosa">
+    <meta name="author" content="Velas La Milagrosa">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="La Milagrosa — Bienestar para tu hogar y tu alma">
+    <meta property="og:description" content="Velas aromáticas artesanales y rituales de autocuidado en Paraguay. Visita nuestras sucursales y experimenta la luz.">
+    <meta property="og:image" content="images/velas_aromaticas.png">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="La Milagrosa — Bienestar para tu hogar y tu alma">
+    <meta property="twitter:description" content="Velas aromáticas artesanales y rituales de autocuidado en Paraguay. Visita nuestras sucursales y experimenta la luz.">
+    <meta property="twitter:image" content="images/velas_aromaticas.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Outfit:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Light Sparks Particle Canvas Background -->
+    <canvas id="sparks-canvas"></canvas>
+
+    <!-- Ambient Warm Orbs Background -->
+    <div class="ambient-glow-container">
+        <div class="ambient-orb orb-1"></div>
+        <div class="ambient-orb orb-2"></div>
+        <div class="ambient-orb orb-3"></div>
+    </div>
+
+    <!-- Cursor Glow -->
+    <div class="cursor-glow"></div>
+
+    <!-- Header / Navigation -->
+    <header class="main-header">
+        <div class="header-container">
+            <a href="#" class="brand" id="brand-logo-link">
+                <img src="images/logo-symbol.svg" alt="Logo Velas La Milagrosa" class="brand-logo-img">
+                <div class="brand-text">
+                    <span class="brand-title">La Milagrosa</span>
+                    <span class="brand-subtitle">BIENESTAR</span>
+                </div>
+            </a>
+
+            <!-- Mobile Navigation Toggle -->
+            <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+                <span class="hamburger"></span>
+            </button>
+
+            <!-- Navigation Links -->
+            <nav class="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#velas-aromaticas" class="nav-link">Velas Aromáticas</a></li>
+                    <li class="nav-item"><a href="#sahumerios" class="nav-link">Sahumerios</a></li>
+                    <li class="nav-item"><a href="#velas-de-cera" class="nav-link">Velas de Cera</a></li>
+                    <li class="nav-item"><a href="#sucursales" class="nav-link">Sucursales</a></li>
+                    <li class="nav-item header-cta-mobile"><a href="https://wa.me/595981000000?text=Hola%20La%20Milagrosa,%20quiero%20conocer%20mas%20sobre%20sus%20productos%20y%20hacer%20un%20pedido." target="_blank" class="cta-button mini">Hacer Pedido</a></li>
+                </ul>
+            </nav>
+
+            <!-- Header Call to Action -->
+            <div class="header-cta">
+                <a href="https://wa.me/595981000000?text=Hola%20La%20Milagrosa,%20quiero%20conocer%20mas%20sobre%20sus%20productos%20y%20hacer%20un%20pedido." target="_blank" class="cta-button border-glow">Hacer Pedido</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section class="hero-section" id="home">
+            <div class="hero-bg-glow"></div>
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="hero-logo-wrapper scroll-reveal">
+                        <img src="images/logo-symbol.svg" alt="Velas La Milagrosa" class="hero-logo-symbol-img">
+                        <h2 class="hero-brand-name">La Milagrosa</h2>
+                        <p class="hero-brand-subtitle">bienestar</p>
+                    </div>
+                    
+                    <h1 class="hero-title scroll-reveal sr-only">La Milagrosa</h1>
+                    <p class="hero-tagline scroll-reveal">Bienestar para tu hogar y tu alma</p>
+                    <div class="hero-divider scroll-reveal"></div>
+                    <p class="hero-description scroll-reveal">Creamos rituales de luz, calma y conexión a través de productos artesanales diseñados conscientemente en el corazón de Asunción.</p>
+                    
+                    <div class="hero-cta-wrapper scroll-reveal">
+                        <a href="#productos" class="btn btn-primary">Descubrir el Ritual</a>
+                        <a href="#sucursales" class="btn btn-secondary">Visitar Tiendas</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Slow bounce anchor scroll indicator -->
+            <a href="#productos" class="scroll-indicator" aria-label="Ir a productos">
+                <span class="scroll-indicator-text">Explorar</span>
+                <svg class="scroll-arrow" width="16" height="24" viewBox="0 0 16 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <line x1="8" y1="0" x2="8" y2="20" stroke="#C9973A" stroke-width="1.5" />
+                    <path d="M3 15L8 20L13 15" stroke="#C9973A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+            </a>
+        </section>
+
+        <!-- Intro/Ritual Concept Section -->
+        <section class="concept-section">
+            <div class="concept-container scroll-reveal">
+                <span class="section-subtitle">El Arte del Cuidado</span>
+                <h2 class="section-title">El poder de encender un momento</h2>
+                <p class="section-desc max-w-600">
+                    Nuestras piezas son elaboradas a mano con cera vegetal, aceites esenciales puros y hierbas cosechadas con intención. No son solo velas; son portales hacia la introspección y la paz diaria.
+                </p>
+            </div>
+        </section>
+
+        <!-- Product Categories Menu / Collection Grid -->
+        <section class="products-section" id="productos">
+            <div class="products-container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-subtitle">Categorías</span>
+                    <h2 class="section-title">Nuestras Creaciones</h2>
+                    <div class="accent-line scroll-reveal reveal-line"></div>
+                </div>
+
+                <div class="products-grid">
+                    
+                    <!-- Card 1: Velas Aromáticas -->
+                    <article class="product-card scroll-reveal reveal-scale" id="velas-aromaticas">
+                        <div class="card-bg" style="background-image: url('images/velas_aromaticas.png');"></div>
+                        <div class="card-gradient"></div>
+                        <div class="card-content">
+                            <span class="card-tag">Autocuidado</span>
+                            <h3 class="card-title">Velas Aromáticas</h3>
+                            <p class="card-desc">Velas en potes de vidrio con flores secas, ambiente cálido y relajante.</p>
+                            <a href="https://wa.me/595981000000?text=Hola%20La%20Milagrosa!%20Me%20interesa%20conocer%20mas%20sobre%20las%20Velas%20Aromaticas." target="_blank" class="btn-card">
+                                <span>Ver productos</span>
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M3.75 9H14.25" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M9.75 4.5L14.25 9L9.75 13.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Card 2: Sahumerios -->
+                    <article class="product-card scroll-reveal reveal-scale" id="sahumerios">
+                        <div class="card-bg" style="background-image: url('images/sahumerios.png');"></div>
+                        <div class="card-gradient"></div>
+                        <div class="card-content">
+                            <span class="card-tag">Purificación</span>
+                            <h3 class="card-title">Sahumerios</h3>
+                            <p class="card-desc">Varillas de incienso encendidas, hierbas aromáticas, humo sutil y sagrado.</p>
+                            <a href="https://wa.me/595981000000?text=Hola%20La%20Milagrosa!%20Me%20interesa%20conocer%20mas%20sobre%20los%20Sahumerios%20y%20Atados%20de%20Hierbas." target="_blank" class="btn-card">
+                                <span>Ver productos</span>
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M3.75 9H14.25" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M9.75 4.5L14.25 9L9.75 13.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Card 3: Velas de Cera -->
+                    <article class="product-card scroll-reveal reveal-scale" id="velas-de-cera">
+                        <div class="card-bg" style="background-image: url('images/velas_de_cera.png');"></div>
+                        <div class="card-gradient"></div>
+                        <div class="card-content">
+                            <span class="card-tag">Artesanal</span>
+                            <h3 class="card-title">Velas de Cera</h3>
+                            <p class="card-desc">Velas artesanales sobre superficies rústicas, cera de abeja y soja derretida.</p>
+                            <a href="https://wa.me/595981000000?text=Hola%20La%20Milagrosa!%20Me%20interesa%20conocer%20mas%20sobre%20las%20Velas%20de%20Cera%20Moldeadas." target="_blank" class="btn-card">
+                                <span>Ver productos</span>
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M3.75 9H14.25" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M9.75 4.5L14.25 9L9.75 13.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Sucursales Section -->
+        <section class="locations-section" id="sucursales">
+            <div class="locations-bg-pattern"></div>
+            <div class="locations-container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-subtitle">Encuéntranos</span>
+                    <h2 class="section-title">Nuestras Sucursales</h2>
+                    <div class="accent-line scroll-reveal reveal-line"></div>
+                    <p class="section-desc max-w-600">Viví la experiencia sensorial de nuestra marca y encontrá tu aroma favorito en cualquiera de nuestras tiendas físicas.</p>
+                </div>
+
+                <div class="locations-grid">
+                    
+                    <!-- Sucursal 1 -->
+                    <div class="location-card scroll-reveal reveal-scale">
+                        <div class="location-icon">
+                            <!-- Golden Pin Icon -->
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2C8.13 2 5 5.13 5 9C5 14.25 12 22 12 22C12 22 19 14.25 19 9C19 5.13 15.87 2 12 2ZM12 11.5C10.62 11.5 9.5 10.38 9.5 9C9.5 7.62 10.62 6.5 12 6.5C13.38 6.5 14.5 7.62 14.5 9C14.5 10.38 13.38 11.5 12 11.5Z" fill="#C9973A"/>
+                            </svg>
+                        </div>
+                        <h3 class="location-name">Casa Central — Pettirosi</h3>
+                        <p class="location-address">Battilana c/ Pettirosi, Asunción</p>
+                        <p class="location-hours">
+                            <span class="hours-label">Horario:</span><br>
+                            Lunes a Sábados: 08:00 – 19:00 hs
+                        </p>
+                        <a href="https://maps.google.com/?q=Battilana+y+Pettirosi,+Asuncion,+Paraguay" target="_blank" class="btn btn-secondary btn-sm">Cómo llegar</a>
+                    </div>
+
+                    <!-- Sucursal 2 -->
+                    <div class="location-card scroll-reveal reveal-scale">
+                        <div class="location-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2C8.13 2 5 5.13 5 9C5 14.25 12 22 12 22C12 22 19 14.25 19 9C19 5.13 15.87 2 12 2ZM12 11.5C10.62 11.5 9.5 10.38 9.5 9C9.5 7.62 10.62 6.5 12 6.5C13.38 6.5 14.5 7.62 14.5 9C14.5 10.38 13.38 11.5 12 11.5Z" fill="#C9973A"/>
+                            </svg>
+                        </div>
+                        <h3 class="location-name">San Lorenzo — Ortiz Guerrero</h3>
+                        <p class="location-address">Av. Manuel Ortiz Guerrero c/ Moisés Bertoni, San Lorenzo</p>
+                        <p class="location-hours">
+                            <span class="hours-label">Horario:</span><br>
+                            Lunes a Sábados: 08:00 – 19:30 hs
+                        </p>
+                        <a href="https://maps.google.com/?q=Av.+Manuel+Ortiz+Guerrero+y+Moises+Bertoni,+San+Lorenzo,+Paraguay" target="_blank" class="btn btn-secondary btn-sm">Cómo llegar</a>
+                    </div>
+
+                    <!-- Sucursal 3 -->
+                    <div class="location-card scroll-reveal reveal-scale">
+                        <div class="location-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2C8.13 2 5 5.13 5 9C5 14.25 12 22 12 22C12 22 19 14.25 19 9C19 5.13 15.87 2 12 2ZM12 11.5C10.62 11.5 9.5 10.38 9.5 9C9.5 7.62 10.62 6.5 12 6.5C13.38 6.5 14.5 7.62 14.5 9C14.5 10.38 13.38 11.5 12 11.5Z" fill="#C9973A"/>
+                            </svg>
+                        </div>
+                        <h3 class="location-name">San Lorenzo — Mercado</h3>
+                        <p class="location-address">Mercado San Lorenzo — Avenida 10 de agosto / Sargento Silva</p>
+                        <p class="location-hours">
+                            <span class="hours-label">Horario:</span><br>
+                            Lunes a Sábados: 07:30 – 18:30 hs
+                        </p>
+                        <a href="https://maps.google.com/?q=Mercado+San+Lorenzo,+Avenida+10+de+agosto+y+Sargento+Silva,+San+Lorenzo,+Paraguay" target="_blank" class="btn btn-secondary btn-sm">Cómo llegar</a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Intention / Wellness Section -->
+        <section class="wellness-section">
+            <div class="wellness-container scroll-reveal">
+                <div class="wellness-card border-glow">
+                    <span class="section-subtitle">Ritual de Bienestar</span>
+                    <h2 class="wellness-title">Crea tu santuario de calma</h2>
+                    <p class="wellness-text">Tu hogar es el reflejo de tu estado mental. Encender un sahumerio o una vela aromática es una declaración consciente de paz, un momento que te regalas a vos y a los que más amás.</p>
+                    <a href="https://wa.me/595981000000?text=Hola%20La%20Milagrosa!%20Me%20gustaria%20recibir%20asesoramiento%20para%20elegir%20mis%20productos%20de%20bienestar." target="_blank" class="btn btn-primary">Recibir Asesoramiento</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            
+            <!-- Brand & Description column -->
+            <div class="footer-col brand-col">
+                <a href="#" class="footer-logo">
+                    <img src="images/logo-symbol.svg" alt="Velas La Milagrosa" class="footer-logo-img">
+                    <span class="footer-brand-name">La Milagrosa</span>
+                </a>
+                <p class="footer-about">Uniendo lo artesanal, lo elegante y lo místico para despertar espacios de calma y elevar la energía diaria a través de la luz.</p>
+            </div>
+
+            <!-- Links Column -->
+            <div class="footer-col links-col">
+                <h4 class="footer-title">Navegación</h4>
+                <ul class="footer-links">
+                    <li><a href="#velas-aromaticas">Velas Aromáticas</a></li>
+                    <li><a href="#sahumerios">Sahumerios</a></li>
+                    <li><a href="#velas-de-cera">Velas de Cera</a></li>
+                    <li><a href="#sucursales">Sucursales</a></li>
+                </ul>
+            </div>
+
+            <!-- Social & Contact Column -->
+            <div class="footer-col contact-col">
+                <h4 class="footer-title">Conectemos</h4>
+                <p class="footer-address">
+                    <svg class="footer-address-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                        <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                    Battilana c/ Pettirosi,<br>Asunción, Paraguay
+                </p>
+                
+                <!-- Social Icons -->
+                <div class="social-links">
+                    <!-- Instagram -->
+                    <a href="https://instagram.com/velaslamilagrosa" target="_blank" aria-label="Instagram de Velas La Milagrosa" class="social-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                        </svg>
+                    </a>
+                    <!-- TikTok -->
+                    <a href="https://tiktok.com/@velaslamilagrosa" target="_blank" aria-label="TikTok de Velas La Milagrosa" class="social-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path>
+                        </svg>
+                    </a>
+                    <!-- WhatsApp -->
+                    <a href="https://wa.me/595981000000?text=Hola%20La%20Milagrosa,%20quiero%20conocer%20mas%20sobre%20sus%20productos." target="_blank" aria-label="WhatsApp de Velas La Milagrosa" class="social-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+        
+        <div class="footer-bottom">
+            <p class="copyright">&copy; 2026 Velas La Milagrosa. Todos los derechos reservados.</p>
+            <p class="hand-crafted">Hecho a mano con intención en Paraguay ✨</p>
+        </div>
+    </footer>
+
+    <!-- Custom Script -->
+    <script src="app.js"></script>
+</body>
+</html>
